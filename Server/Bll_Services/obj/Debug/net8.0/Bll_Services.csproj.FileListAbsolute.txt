@@ -1,0 +1,77 @@
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\refint\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Bll_Services\obj\Debug\net8.0\ref\Bll_Services.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.deps.json
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.runtimeconfig.json
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\IDal_IRepository.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\IDal_IRepository.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Serv.E59EB5EE.Up2Date
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\refint\Bll_Services.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\ref\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\IDal_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\IDal_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Serv.E59EB5EE.Up2Date
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\refint\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\Bll_Services.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Bll_Services\obj\Debug\net8.0\ref\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Bll_Services.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Bll_Services.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\IDal_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\IDal_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Serv.E59EB5EE.Up2Date
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\refint\Bll_Services.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\Bll_Services.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Bll_Services\obj\Debug\net8.0\ref\Bll_Services.dll

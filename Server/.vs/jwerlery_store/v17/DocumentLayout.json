@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\jwerlery_store\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|solutionrelative:jwerlery_store\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\idal_irepository\\idalpurchasedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|solutionrelative:idal_irepository\\idalpurchasedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\jwerlery_store\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|solutionrelative:jwerlery_store\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\jwerlery_store\\controllers\\purchasedetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|solutionrelative:jwerlery_store\\controllers\\purchasedetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\ibll_irepository\\ibllpurchasedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|solutionrelative:ibll_irepository\\ibllpurchasedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\ibll_irepository\\ibllpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|solutionrelative:ibll_irepository\\ibllpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dal_repository\\purchasedetaildal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|solutionrelative:dal_repository\\purchasedetaildal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dal_repository\\purchasedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|solutionrelative:dal_repository\\purchasedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dal_repository\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|solutionrelative:dal_repository\\productdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\bll_services\\purchasedetailbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|solutionrelative:bll_services\\purchasedetailbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\bll_services\\purchasebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|solutionrelative:bll_services\\purchasebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\bll_services\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|solutionrelative:bll_services\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\bll_services\\productbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|solutionrelative:bll_services\\productbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\bll_services\\customerbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E1503A-A115-40DB-9FDE-8CA196DA3B0E}|Bll_Services\\Bll_Services.csproj|solutionrelative:bll_services\\customerbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30250C0-D5D3-4D34-B751-3C814DEB9EAF}|Dto_Common_Enteties\\Dto_Common_Enteties.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dto_common_enteties\\purchasedetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30250C0-D5D3-4D34-B751-3C814DEB9EAF}|Dto_Common_Enteties\\Dto_Common_Enteties.csproj|solutionrelative:dto_common_enteties\\purchasedetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dal_repository\\converters\\purchaseconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|solutionrelative:dal_repository\\converters\\purchaseconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30250C0-D5D3-4D34-B751-3C814DEB9EAF}|Dto_Common_Enteties\\Dto_Common_Enteties.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dto_common_enteties\\purchasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30250C0-D5D3-4D34-B751-3C814DEB9EAF}|Dto_Common_Enteties\\Dto_Common_Enteties.csproj|solutionrelative:dto_common_enteties\\purchasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\idal_irepository\\idallpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|solutionrelative:idal_irepository\\idallpurchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\idal_irepository\\idalcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|solutionrelative:idal_irepository\\idalcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\ibll_irepository\\ibllcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|solutionrelative:ibll_irepository\\ibllcustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dal_repository\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|solutionrelative:dal_repository\\customerdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\jwerlery_store\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|solutionrelative:jwerlery_store\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\ibll_irepository\\ibllproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|solutionrelative:ibll_irepository\\ibllproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30250C0-D5D3-4D34-B751-3C814DEB9EAF}|Dto_Common_Enteties\\Dto_Common_Enteties.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dto_common_enteties\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30250C0-D5D3-4D34-B751-3C814DEB9EAF}|Dto_Common_Enteties\\Dto_Common_Enteties.csproj|solutionrelative:dto_common_enteties\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\ibll_irepository\\ibllorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805BD14A-15CE-46A7-B396-D1CE0ECA8459}|Ibll_IRepository\\Ibll_IRepository.csproj|solutionrelative:ibll_irepository\\ibllorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\dal_repository\\converters\\productsconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C97AA84-8900-41BC-A884-075C01092C77}|Dal_Repository\\Dal_Repository.csproj|solutionrelative:dal_repository\\converters\\productsconverters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\idal_irepository\\idalproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1DE1597-F38B-43E5-9CFB-1151DD334038}|IDal_IRepository\\IDal_IRepository.csproj|solutionrelative:idal_irepository\\idalproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\jwerlery_store\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|solutionrelative:jwerlery_store\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|c:\\users\\\u05E8\u05D7\u05DC\u05D9\\desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\server\\jwerlery_store\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{77DBB4C6-924F-4AA8-8E71-92B9FC94142B}|jwerlery_store\\jwerlery_store.csproj|solutionrelative:jwerlery_store\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBllPurchase.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllPurchase.cs",
+              "RelativeDocumentMoniker": "Ibll_IRepository\\IBllPurchase.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllPurchase.cs",
+              "RelativeToolTip": "Ibll_IRepository\\IBllPurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:24:17.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBllPurchaseDetail.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllPurchaseDetail.cs",
+              "RelativeDocumentMoniker": "Ibll_IRepository\\IBllPurchaseDetail.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllPurchaseDetail.cs",
+              "RelativeToolTip": "Ibll_IRepository\\IBllPurchaseDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:24:19.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "purchaseDetailController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\purchaseDetailController.cs",
+              "RelativeDocumentMoniker": "jwerlery_store\\Controllers\\purchaseDetailController.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\purchaseDetailController.cs",
+              "RelativeToolTip": "jwerlery_store\\Controllers\\purchaseDetailController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:10:31.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "jwerlery_store\\Controllers\\PurchaseController.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "jwerlery_store\\Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:08:14.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDalPurchaseDetail.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDalPurchaseDetail.cs",
+              "RelativeDocumentMoniker": "IDal_IRepository\\IDalPurchaseDetail.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDalPurchaseDetail.cs",
+              "RelativeToolTip": "IDal_IRepository\\IDalPurchaseDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T23:49:38.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "productsController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\productsController.cs",
+              "RelativeDocumentMoniker": "jwerlery_store\\Controllers\\productsController.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\productsController.cs",
+              "RelativeToolTip": "jwerlery_store\\Controllers\\productsController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:48:23.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PurchaseDetailDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\PurchaseDetailDal.cs",
+              "RelativeDocumentMoniker": "Dal_Repository\\PurchaseDetailDal.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\PurchaseDetailDal.cs",
+              "RelativeToolTip": "Dal_Repository\\PurchaseDetailDal.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:26:49.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PurchaseDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\PurchaseDal.cs",
+              "RelativeDocumentMoniker": "Dal_Repository\\PurchaseDal.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\PurchaseDal.cs",
+              "RelativeToolTip": "Dal_Repository\\PurchaseDal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T09:18:27.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\ProductDal.cs",
+              "RelativeDocumentMoniker": "Dal_Repository\\ProductDal.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\ProductDal.cs",
+              "RelativeToolTip": "Dal_Repository\\ProductDal.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswDEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:33:15.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PurchaseDetailBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\PurchaseDetailBll.cs",
+              "RelativeDocumentMoniker": "Bll_Services\\PurchaseDetailBll.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\PurchaseDetailBll.cs",
+              "RelativeToolTip": "Bll_Services\\PurchaseDetailBll.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:26:30.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PurchaseBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\PurchaseBll.cs",
+              "RelativeDocumentMoniker": "Bll_Services\\PurchaseBll.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\PurchaseBll.cs",
+              "RelativeToolTip": "Bll_Services\\PurchaseBll.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T18:26:37.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\Order.cs",
+              "RelativeDocumentMoniker": "Bll_Services\\Order.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\Order.cs",
+              "RelativeToolTip": "Bll_Services\\Order.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAuwA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T08:22:12.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\ProductBll.cs",
+              "RelativeDocumentMoniker": "Bll_Services\\ProductBll.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\ProductBll.cs",
+              "RelativeToolTip": "Bll_Services\\ProductBll.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwBAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:38:43.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerBll.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\CustomerBll.cs",
+              "RelativeDocumentMoniker": "Bll_Services\\CustomerBll.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Bll_Services\\CustomerBll.cs",
+              "RelativeToolTip": "Bll_Services\\CustomerBll.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwv0IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:47:37.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PurchaseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dto_Common_Enteties\\PurchaseDTO.cs",
+              "RelativeDocumentMoniker": "Dto_Common_Enteties\\PurchaseDTO.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dto_Common_Enteties\\PurchaseDTO.cs",
+              "RelativeToolTip": "Dto_Common_Enteties\\PurchaseDTO.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:44:27.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PurchaseDetailDTO.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dto_Common_Enteties\\PurchaseDetailDTO.cs",
+              "RelativeDocumentMoniker": "Dto_Common_Enteties\\PurchaseDetailDTO.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dto_Common_Enteties\\PurchaseDetailDTO.cs",
+              "RelativeToolTip": "Dto_Common_Enteties\\PurchaseDetailDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:55:04.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PurchaseConverters.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\Converters\\PurchaseConverters.cs",
+              "RelativeDocumentMoniker": "Dal_Repository\\Converters\\PurchaseConverters.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\Converters\\PurchaseConverters.cs",
+              "RelativeToolTip": "Dal_Repository\\Converters\\PurchaseConverters.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T20:47:45.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IDallPurchase.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDallPurchase.cs",
+              "RelativeDocumentMoniker": "IDal_IRepository\\IDallPurchase.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDallPurchase.cs",
+              "RelativeToolTip": "IDal_IRepository\\IDallPurchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:37:53.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IBllProduct.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllProduct.cs",
+              "RelativeDocumentMoniker": "Ibll_IRepository\\IBllProduct.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllProduct.cs",
+              "RelativeToolTip": "Ibll_IRepository\\IBllProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:38:35.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IDalCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDalCustomer.cs",
+              "RelativeDocumentMoniker": "IDal_IRepository\\IDalCustomer.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDalCustomer.cs",
+              "RelativeToolTip": "IDal_IRepository\\IDalCustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T15:59:49.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "customerController.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\customerController.cs",
+              "RelativeDocumentMoniker": "jwerlery_store\\Controllers\\customerController.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Controllers\\customerController.cs",
+              "RelativeToolTip": "jwerlery_store\\Controllers\\customerController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:02:06.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IBllCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllCustomer.cs",
+              "RelativeDocumentMoniker": "Ibll_IRepository\\IBllCustomer.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllCustomer.cs",
+              "RelativeToolTip": "Ibll_IRepository\\IBllCustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T16:01:24.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerDal.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\CustomerDal.cs",
+              "RelativeDocumentMoniker": "Dal_Repository\\CustomerDal.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\CustomerDal.cs",
+              "RelativeToolTip": "Dal_Repository\\CustomerDal.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T22:34:29.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IBllOrder.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllOrder.cs",
+              "RelativeDocumentMoniker": "Ibll_IRepository\\IBllOrder.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Ibll_IRepository\\IBllOrder.cs",
+              "RelativeToolTip": "Ibll_IRepository\\IBllOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:21:34.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductDTO.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dto_Common_Enteties\\ProductDTO.cs",
+              "RelativeDocumentMoniker": "Dto_Common_Enteties\\ProductDTO.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dto_Common_Enteties\\ProductDTO.cs",
+              "RelativeToolTip": "Dto_Common_Enteties\\ProductDTO.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAUwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:33:50.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductsConverters.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\Converters\\ProductsConverters.cs",
+              "RelativeDocumentMoniker": "Dal_Repository\\Converters\\ProductsConverters.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\Dal_Repository\\Converters\\ProductsConverters.cs",
+              "RelativeToolTip": "Dal_Repository\\Converters\\ProductsConverters.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:40:46.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IDalProduct.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDalProduct.cs",
+              "RelativeDocumentMoniker": "IDal_IRepository\\IDalProduct.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\IDal_IRepository\\IDalProduct.cs",
+              "RelativeToolTip": "IDal_IRepository\\IDalProduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:38:19.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Program.cs",
+              "RelativeDocumentMoniker": "jwerlery_store\\Program.cs",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\Program.cs",
+              "RelativeToolTip": "jwerlery_store\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAYwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:29:44.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\appsettings.json",
+              "RelativeDocumentMoniker": "jwerlery_store\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u05E8\u05D7\u05DC\u05D9\\Desktop\\\u05DE\u05E1\u05DC\u05D5\u05DC\\\u05E4\u05E8\u05D5\u05D9\u05E7\u05D8 \u05D0\u05E0\u05D2\u05D5\u05DC\u05E8 \u05E1\u05D9 \u05E9\u05D0\u05E8\u05E4\\Server\\jwerlery_store\\appsettings.json",
+              "RelativeToolTip": "jwerlery_store\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-29T19:48:35.498Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

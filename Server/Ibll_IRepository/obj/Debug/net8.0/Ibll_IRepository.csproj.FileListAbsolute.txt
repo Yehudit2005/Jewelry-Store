@@ -1,0 +1,65 @@
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\refint\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\ref\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.deps.json
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.runtimeconfig.json
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRe.B4B22A8B.Up2Date
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\refint\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\ref\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRe.B4B22A8B.Up2Date
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\refint\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Ibll_IRepository\obj\Debug\net8.0\ref\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\bin\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRe.B4B22A8B.Up2Date
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\refint\Ibll_IRepository.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\Ibll_IRepository.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Ibll_IRepository\obj\Debug\net8.0\ref\Ibll_IRepository.dll

@@ -1,0 +1,56 @@
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\refint\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר חנות תכשיטים\jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\ref\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.deps.json
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.runtimeconfig.json
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\refint\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\ref\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\refint\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\c# jwerlery_store\Dto_Common_Enteties\obj\Debug\net8.0\ref\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.deps.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.runtimeconfig.json
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\bin\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.AssemblyReference.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfoInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.AssemblyInfo.cs
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.csproj.CoreCompileInputs.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\refint\Dto_Common_Enteties.dll
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.pdb
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\Dto_Common_Enteties.genruntimeconfig.cache
+C:\Users\רחלי\Desktop\מסלול\פרויקט אנגולר סי שארפ\Server\Dto_Common_Enteties\obj\Debug\net8.0\ref\Dto_Common_Enteties.dll
